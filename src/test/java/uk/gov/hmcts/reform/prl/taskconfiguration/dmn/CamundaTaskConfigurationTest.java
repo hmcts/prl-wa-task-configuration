@@ -63,6 +63,32 @@ class CamundaTaskConfigurationTest extends DmnDecisionTableBaseUnitTest {
     }
 
     @Test
+    void newtt() {
+        VariableMap inputVariables = new VariableMapImpl();
+        Map<String, Object> caseData = new HashMap<>(); // allow null values
+
+        String caseName = "Test Case Name";
+        caseData.put("caseNameHmctsInternal", caseName);
+        inputVariables.putValue("caseData", caseData);
+
+        inputVariables.putValue(
+            "taskAttributes",
+            Map.of("taskId", "1234",
+                   "taskType", "reviewSolicitorOrderProvided",
+                   "name", "additionalProperties_1234",
+                   "orderId", "1234"
+            )
+        );
+
+        DmnDecisionTableResult dmnDecisionTableResult = evaluateDmnTable(inputVariables);
+        assertTrue(dmnDecisionTableResult.getResultList().contains(Map.of(
+            "name", "caseName",
+            "canReconfigure", true,
+            "value", caseName
+        )));
+    }
+
+    @Test
     void when_caseData_then_return_expected_caseManagementLocation() {
         String region = "2";
         String baseLocation = "283922";
