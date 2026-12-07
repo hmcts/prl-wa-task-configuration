@@ -63,9 +63,9 @@ class CamundaTaskConfigurationTest extends DmnDecisionTableBaseUnitTest {
     }
 
     @Test
-    void newtt() {
+    void when_caseData_then_return_expected_caseName() {
         VariableMap inputVariables = new VariableMapImpl();
-        Map<String, Object> caseData = new HashMap<>(); // allow null values
+        Map<String, Object> caseData = new HashMap<>();
 
         String caseName = "Test Case Name";
         caseData.put("caseNameHmctsInternal", caseName);
