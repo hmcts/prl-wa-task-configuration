@@ -1562,7 +1562,7 @@ class CamundaTaskConfigurationTest extends DmnDecisionTableBaseUnitTest {
         switch (taskType) {
             case "checkApplicationFL401":
             case "checkApplicationResubmittedFL401":
-                return "[Add Case Number](/cases/case-details/${[CASE_REFERENCE]}/trigger/"
+                return "[DA issue case](/cases/case-details/${[CASE_REFERENCE]}/trigger/"
                     + "fl401IssueCase/fl401IssueCase1)";
 
             case "checkApplicationC100":
@@ -1572,7 +1572,7 @@ class CamundaTaskConfigurationTest extends DmnDecisionTableBaseUnitTest {
 
             case "addCaseNumber":
             case "addCaseNumberResubmitted":
-                return "[Add Case Number](/cases/case-details/${[CASE_REFERENCE]}/trigger/caseNumber/caseNumber1)";
+                return "[DA issue case](/cases/case-details/${[CASE_REFERENCE]}/trigger/caseNumber/caseNumber1)";
 
             case "sendToGateKeeperFL401":
             case "sendToGateKeeperResubmittedFL401":
