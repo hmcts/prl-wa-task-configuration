@@ -82,7 +82,7 @@ taskAttributes. taskType else if(taskType != null) then taskType else null</text
           <text>"caseName"</text>
         </outputEntry>
         <outputEntry id="LiteralExpression_06tqng3">
-          <text>if caseData.applicantCaseName !=null then caseData.applicantCaseName else "Family PrL"</text>
+          <text>if caseData.caseNameHmctsInternal !=null then caseData.caseNameHmctsInternal else "Family PrL"</text>
         </outputEntry>
         <outputEntry id="LiteralExpression_09ruaaf">
           <text>"true"</text>
