@@ -3,3 +3,4 @@ java:
   image: 'hmctsprod.azurecr.io/rpe/spring-boot-template:latest'
   ingressHost: prl-wa-task-configuration-{{ .Values.global.environment }}.service.core-compute-{{ .Values.global.environment }}.internal
   environment:
+    DUMMY_VAR: 1
