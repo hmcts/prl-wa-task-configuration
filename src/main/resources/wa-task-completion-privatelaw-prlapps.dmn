@@ -72,7 +72,7 @@
       </rule>
       <rule id="DecisionRule_1q8g2nu">
         <inputEntry id="UnaryTests_0htkc9k">
-          <text>"fl401IssueCase"</text>
+          <text>"fl401IssueCase","fl401AddCaseNumber"</text>
         </inputEntry>
         <inputEntry id="UnaryTests_1siiz6g">
           <text></text>
@@ -100,7 +100,7 @@
       </rule>
       <rule id="DecisionRule_0umm75f">
         <inputEntry id="UnaryTests_1vwfhuf">
-          <text>"fl401IssueCase"</text>
+          <text>"fl401IssueCase","fl401AddCaseNumber"</text>
         </inputEntry>
         <inputEntry id="UnaryTests_0jegtl8">
           <text></text>
