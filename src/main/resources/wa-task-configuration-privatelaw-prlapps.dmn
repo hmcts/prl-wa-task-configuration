@@ -2907,7 +2907,30 @@ taskAttributes. taskType else if(taskType != null) then taskType else null</text
           <text>"title"</text>
         </outputEntry>
         <outputEntry id="LiteralExpression_06j36ny">
-          <text>if (caseData.messages[1].value.internalOrExternalMessage != "EXTERNAL") then if (string length("Reply to the Message From " + caseData.messages[1].value.senderName + "      Subject: " + caseData.messages[1].value.messageSubject) &gt; 97 ) then (substring("Reply to the Message From " + caseData.messages[1].value.senderName + "      Subject: " + caseData.messages[1].value.messageSubject, 1,97) + "...") else "Reply to the Message From " + caseData.messages[1].value.senderName + "      Subject: " + caseData.messages[1].value.messageSubject else "Reply to the Message"</text>
+          <text>{
+    isUrgent:
+        (caseData.sendMessageObject != null and caseData.sendMessageObject.internalMessageUrgent = "Yes")
+        or (caseData.replyMessageObject != null and caseData.replyMessageObject.internalMessageUrgent = "Yes"),
+
+    prefix:
+        if isUrgent then "(URGENT) " else "",
+
+    baseTitle:
+        if caseData.messages[1].value.internalOrExternalMessage != "EXTERNAL" then
+            "Reply to the Message From " + caseData.messages[1].value.senderName
+            + "      Subject: " + caseData.messages[1].value.messageSubject
+        else
+            "Reply to the Message",
+
+    fullTitle:
+        prefix + baseTitle,
+
+    result:
+        if string length(fullTitle) &gt; 97 then
+            substring(fullTitle, 1, 97) + "..."
+        else
+            fullTitle
+}.result</text>
         </outputEntry>
         <outputEntry id="LiteralExpression_035xh5o">
           <text></text>
@@ -3872,38 +3895,6 @@ else 5000</text>
           <text>if ((caseData.caseTypeOfApplication!=null and caseData.caseTypeOfApplication = "FL401") or (caseData.draftOrderCollection!=null and caseData.draftOrderCollection[id = orderId][1]!=null and caseData.draftOrderCollection[id = orderId][1].value!=null and caseData.draftOrderCollection[id = orderId][1].value.checkIsThisUrgent="Yes") or (caseData.orderCollection!=null and caseData.orderCollection[id = orderId][1]!=null and caseData.orderCollection[id = orderId][1].value!=null and caseData.orderCollection[id = orderId][1].value.checkIsThisUrgent="Yes")) then 1000 else 5000</text>
         </outputEntry>
         <outputEntry id="LiteralExpression_0j5s3qq">
-          <text></text>
-        </outputEntry>
-      </rule>
-      <rule id="DecisionRule_0iherex">
-        <inputEntry id="UnaryTests_1wyznfi">
-          <text></text>
-        </inputEntry>
-        <inputEntry id="UnaryTests_11rb4wd">
-          <text>"replyToMessageForCourtAdminC100"</text>
-        </inputEntry>
-        <inputEntry id="UnaryTests_0834xb2">
-          <text></text>
-        </inputEntry>
-        <inputEntry id="UnaryTests_0pl57jt">
-          <text></text>
-        </inputEntry>
-        <inputEntry id="UnaryTests_162ncja">
-          <text></text>
-        </inputEntry>
-        <inputEntry id="UnaryTests_1a5o8ci">
-          <text></text>
-        </inputEntry>
-        <inputEntry id="UnaryTests_19d44aq">
-          <text></text>
-        </inputEntry>
-        <outputEntry id="LiteralExpression_0p85xv6">
-          <text>"title"</text>
-        </outputEntry>
-        <outputEntry id="LiteralExpression_1ar8kp1">
-          <text>if (caseData.sendMessageObject!=null and caseData.sendMessageObject.internalMessageUrgent="Yes") or (caseData.replyMessageObject!=null and caseData.replyMessageObject.internalMessageUrgent="Yes") then "(URGENT) " + substring(taskAttributes.title,1,88) else taskAttributes.title</text>
-        </outputEntry>
-        <outputEntry id="LiteralExpression_07ssu98">
           <text></text>
         </outputEntry>
       </rule>
