@@ -3794,7 +3794,7 @@ taskAttributes. taskType else if(taskType != null) then taskType else null</text
           <text>"majorPriority"</text>
         </outputEntry>
         <outputEntry id="LiteralExpression_1viro15">
-          <text>if (caseData.sendMessageObject!=null and caseData.sendMessageObject.internalMessageUrgent="Yes") or (caseData.replyMessageObject!=null and caseData.replyMessageObject.internalMessageUrgent="Yes") then 1000 else 5000</text>
+          <text>if (caseData.sendMessageObject!=null and caseData.sendMessageObject.internalMessageUrgent="Yes") or (caseData.replyMessageObject!=null and caseData.replyMessageObject.internalMessageUrgent="Yes") then 900 else 5000</text>
         </outputEntry>
         <outputEntry id="LiteralExpression_0l3b0hx">
           <text></text>
