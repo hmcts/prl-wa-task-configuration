@@ -532,7 +532,7 @@
           <text></text>
         </inputEntry>
         <inputEntry id="UnaryTests_0kw1v05">
-          <text>"sendToGateKeeper","fl401SendToGateKeeper","issueAndSendToLocalCourtCallback","fl401AddCaseNumber","returnApplication","recordFinalDecision","processUrgentHelpWithFees","exitAwaitingInformation"</text>
+          <text>"sendToGateKeeper","fl401SendToGateKeeper","issueAndSendToLocalCourtCallback","fl401IssueCase","returnApplication","recordFinalDecision","processUrgentHelpWithFees","exitAwaitingInformation"</text>
         </inputEntry>
         <inputEntry id="UnaryTests_12b9nl1">
           <text></text>
@@ -555,7 +555,7 @@
           <text></text>
         </inputEntry>
         <inputEntry id="UnaryTests_07gjhsa">
-          <text>"sendToGateKeeper","fl401SendToGateKeeper","issueAndSendToLocalCourtCallback","fl401AddCaseNumber","returnApplication","recordFinalDecision","processUrgentHelpWithFees","exitAwaitingInformation"</text>
+          <text>"sendToGateKeeper","fl401SendToGateKeeper","issueAndSendToLocalCourtCallback","fl401IssueCase","returnApplication","recordFinalDecision","processUrgentHelpWithFees","exitAwaitingInformation"</text>
         </inputEntry>
         <inputEntry id="UnaryTests_1blzkio">
           <text></text>
@@ -578,7 +578,7 @@
           <text></text>
         </inputEntry>
         <inputEntry id="UnaryTests_0i55fp9">
-          <text>"sendToGateKeeper","fl401SendToGateKeeper","issueAndSendToLocalCourtCallback","fl401AddCaseNumber","returnApplication","recordFinalDecision","processUrgentHelpWithFees","exitAwaitingInformation"</text>
+          <text>"sendToGateKeeper","fl401SendToGateKeeper","issueAndSendToLocalCourtCallback","fl401IssueCase","returnApplication","recordFinalDecision","processUrgentHelpWithFees","exitAwaitingInformation"</text>
         </inputEntry>
         <inputEntry id="UnaryTests_1xx7l8t">
           <text></text>
@@ -594,6 +594,29 @@
         </outputEntry>
         <outputEntry id="LiteralExpression_1gatpo9">
           <text>"informationRequestedReviewByDateUpdateAdmin"</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_06ka6dh">
+        <inputEntry id="UnaryTests_1o87b4z">
+          <text></text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0awtljx">
+          <text>"fl401IssueCase"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1b9lawr">
+          <text></text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0uxxe05">
+          <text>"Reconfigure"</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1a45gi3">
+          <text></text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0lv5ibq">
+          <text></text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1gy3tkx">
+          <text></text>
         </outputEntry>
       </rule>
       <rule id="DecisionRule_0r1yzc8">

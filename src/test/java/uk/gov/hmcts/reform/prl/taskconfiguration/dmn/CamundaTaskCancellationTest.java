@@ -263,7 +263,7 @@ class CamundaTaskCancellationTest extends DmnDecisionTableBaseUnitTest {
             ),
             Arguments.of(
                 "AWAITING_INFORMATION",
-                "fl401AddCaseNumber",
+                "fl401IssueCase",
                 "CASE_ISSUED",
                 List.of(
                     Map.of(
@@ -277,6 +277,9 @@ class CamundaTaskCancellationTest extends DmnDecisionTableBaseUnitTest {
                     Map.of(
                         "action", "Cancel",
                         "processCategories", "informationRequestedReviewByDateUpdateAdmin"
+                    ),
+                    Map.of(
+                        "action", "Reconfigure"
                     )
                 )
             ),
@@ -459,7 +462,7 @@ class CamundaTaskCancellationTest extends DmnDecisionTableBaseUnitTest {
         DmnDecisionTableImpl logic = (DmnDecisionTableImpl) decision.getDecisionLogic();
         assertThat(logic.getInputs().size(), is(3));
         assertThat(logic.getOutputs().size(), is(4));
-        assertThat(logic.getRules().size(), is(28));
+        assertThat(logic.getRules().size(), is(29));
 
     }
 }
